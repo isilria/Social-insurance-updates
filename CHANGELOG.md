@@ -2,6 +2,39 @@
 
 GitHub 릴리스에서 모은 내용입니다. 실행 파일과 소스 ZIP은 각 릴리스에 첨부돼 있습니다.
 
+## [v2.5.8](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.8) · 2026-12-21
+
+○ 사용성 개선
+
+## [v2.5.7](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.7) · 2026-12-18
+
+○ 사용성　개선
+
+## [v2.5.6](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.6) · 2026-12-18
+
+○ 인건비　신청서　변경　양식　적용
+
+## [v2.5.5](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.5) · 2026-12-18
+
+○ 사용성 개선
+
+## [v2.5.4](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.4) · 2026-12-17
+
+○ 추징/환급 대상 수정 전 자료 조회 기능 추가
+
+## [v2.5.3](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.3) · 2026-12-09
+
+사용성 개선
+
+## [v2.5.2](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.2) · 2026-12-09
+
+사용성 개선
+UI 수정
+
+## [v2.5.1](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.5.1) · 2026-11-30
+
+UI 개선
+
 ## [v2.4.0](https://github.com/isilria/Social-insurance-updates/releases/tag/v2.4.0) · 2026-11-27
 
 ○ 매뉴얼　탑재
